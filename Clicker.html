@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stimulation Clicker</title>
+    <link rel="stylesheet" href="Clicker.css">
+</head>
+<body>
+    <h1>Stimulation Clicker</h1>
+
+    <!-- Score Card -->
+    <div class="score-card">
+        <p>Score: <span id="score">0</span></p>
+        <button id="clicker">Klik hier!</button>
+    </div>
+
+    <!-- Upgrades -->
+    <h2>Upgrades</h2>
+    <div id="upgrades-container">
+
+        <!-- Auto-Click Upgrade -->
+        <div class="upgrade-card">
+            <button class="upgrade-btn" data-upgrade="autoClick">🚀 Koop Auto-Click (+1/sec)</button>
+            <p>Kost: <span class="upgradeCost">50</span></p>
+            <p>Auto-Clicks: <span class="autoClicks">0</span></p>
+        </div>
+
+        <!-- Double Click Upgrade -->
+        <div class="upgrade-card">
+            <button class="upgrade-btn" data-upgrade="doubleClick">⚡ Koop Double Click (x2 per klik)</button>
+            <p>Kost: <span class="upgradeCost">100</span></p>
+            <p>Double Clicks: <span class="doubleClicks">0</span></p>
+        </div>
+
+        <!-- Mega Click Upgrade -->
+        <div class="upgrade-card">
+            <button class="upgrade-btn" data-upgrade="megaClick">💥 Koop Mega Click (+10 per klik)</button>
+            <p>Kost: <span class="upgradeCost">500</span></p>
+            <p>Mega Clicks: <span class="megaClicks">0</span></p>
+        </div>
+
+    </div>
+
+    <script src="clicker.js"></script>
+</body>
+</html>

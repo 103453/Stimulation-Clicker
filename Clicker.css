@@ -1,0 +1,129 @@
+/* ======= Basis layout ======= */
+body {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #cccccc;
+}
+
+/* Achtergrondafbeelding met opacity */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("low-taper-fade-ninja.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.07;
+    z-index: -1;
+}
+
+/* Teksten */
+h1, h2, p {
+    color: #333;
+    text-align: center;
+}
+
+h1 { margin-top: 20px; font-size: 2.2rem; }
+h2 { margin-top: 30px; font-size: 1.6rem; }
+
+/* Buttons algemeen */
+button {
+    font-size: 18px;
+    padding: 10px 15px;
+    margin: 10px 0;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+/* Hoofdclicker knop */
+#clicker {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: white;
+    font-size: 20px;
+    padding: 15px 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 100%;
+}
+
+#clicker:hover {
+    background: linear-gradient(135deg, #66bb6a, #388e3c);
+    transform: translateY(-2px);
+}
+
+#clicker:active {
+    transform: translateY(1px);
+}
+
+/* Score card */
+.score-card {
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    max-width: 300px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.score-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.score-card p { font-size: 1.2rem; font-weight: bold; margin: 0 0 15px 0; }
+
+/* Upgrade card */
+.upgrade-card {
+    background: rgba(255,255,255,0.85);
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    max-width: 320px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.upgrade-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.upgrade-btn {
+    background: linear-gradient(135deg, #2196F3, #1769aa);
+    color: white;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.upgrade-btn:hover {
+    background: linear-gradient(135deg, #42a5f5, #1e88e5);
+    transform: translateY(-2px);
+}
+
+.upgrade-btn:active {
+    transform: translateY(1px);
+}
+
+.upgrade-card p { margin-top: 10px; font-weight: bold; color: #333; }
+.upgrade-card small { font-size: 12px; color: #f0f0f0; opacity: 0.9; }
+
+/* Score pop animatie */
+@keyframes pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+.pop {
+    animation: pop 0.2s ease;
+}
